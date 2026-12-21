@@ -18,7 +18,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077b5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0e27"/>
   </a>
   &nbsp;
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:hemavarshithreddy.bh7@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-ff6b35?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0e27"/>
   </a>
   &nbsp;
@@ -67,14 +67,9 @@ class VarshithReddy:
 <!-- TECH STACK -->
 ## 🛠️ Tech Stack & Tools
 
-<!-- Animated 3D Icons from TechStack Generator -->
+<!-- Tech Stack Icons -->
 <p align="center">
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="85" height="85"/>
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="85" height="85"/>
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="85" height="85"/>
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="85" height="85"/>
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="85" height="85"/>
-  <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="85" height="85"/>
+  <img src="https://skillicons.dev/icons?i=js,react,python,docker,github,mysql&theme=dark" alt="JavaScript, React, Python, Docker, GitHub, MySQL"/>
 </p>
 
 <!-- 3D-Style Badges -->
@@ -138,7 +133,7 @@ class VarshithReddy:
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=2400031215-VarshithReddy&bg_color=0a0e27&color=00d4ff&line=0d4f8c&point=00d4ff&area=true&area_color=0d4f8c&hide_border=true&radius=16&custom_title=Varshith's%20Contribution%20Graph" width="100%" alt="Contribution Graph"/>
+  <img src="./activity-graph.svg" width="100%" alt="Contribution Graph"/>
 </p>
 
 ---

@@ -1,0 +1,41 @@
+name: Generate Activity Graph
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  update-activity-graph:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate activity graph SVG
+        uses: maurodesouza/github-readme-activity-graph-action@v1.1.1
+        with:
+          username: ${{ github.repository_owner }}
+          options: "bg_color=0a0e27&color=00d4ff&line=0d4f8c&point=00d4ff&area=true&area_color=0d4f8c&hide_border=true&radius=16&custom_title=Varshith's%20Contribution%20Graph"
+          output_path: activity-graph.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Validate SVG
+        run: |
+          if ! head -c 500 activity-graph.svg | grep -q '<svg'; then
+            echo "ERROR: Generated file is not a valid SVG!"
+            cat activity-graph.svg
+            exit 1
+          fi
+
+      - name: Commit and Push
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add activity-graph.svg
+          git diff --staged --quiet && echo "No changes to commit" || (git commit -m "Update Activity Graph [skip ci]" && git pull --rebase origin main && git push)
